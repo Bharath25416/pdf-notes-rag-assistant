@@ -1,0 +1,30 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local FAISS index and vectorstore folders
+faiss_index/
+vectorstore/
+indexes/
+*.faiss
+*.pkl
+
+# Temporary uploads and OS files
+tmp/
+uploads/
+.DS_Store
+Thumbs.db
